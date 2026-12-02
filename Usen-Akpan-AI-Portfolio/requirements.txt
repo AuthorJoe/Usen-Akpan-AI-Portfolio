@@ -1,0 +1,14 @@
+numpy
+matplotlib
+seaborn
+pandas
+pillow
+opencv-python-headless
+scikit-learn
+scikit-image
+torch
+torchvision
+torchsummary
+tqdm
+ultralytics
+transformers
